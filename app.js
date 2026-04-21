@@ -23,6 +23,6 @@ app.get("/hello", (req, res) => {
     res.json({ message: "Hello from Express App!" });
 });
 
-app.listen(PORT, () => {
-    console.log(`------- Server is running fine on port ${PORT} ---------`);
+app.listen(PORT, "0.0.0.0", () => {
+    console.log(`Server running on port ${PORT}`);
 });
